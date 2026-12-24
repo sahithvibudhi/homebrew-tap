@@ -28,8 +28,7 @@ cask "vibetree" do
   ]
 
   caveats <<~EOS
-    macOS reports VibeTree 0.3.0 as damaged because the app bundle is not signed.
-    To open it, remove the quarantine flag:
-      xattr -dr com.apple.quarantine /Applications/VibeTree.app
+    VibeTree is not yet notarized by Apple, so macOS blocks the first launch.
+    Open it once, then click Open Anyway under System Settings > Privacy & Security.
   EOS
 end
