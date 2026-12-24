@@ -1,12 +1,12 @@
 cask "vibetree" do
-  version "0.2.0"
+  version "0.3.0"
 
   on_arm do
-    sha256 "cb8a9df6f7d18a65bad24e288b15299ca2f8ee63d6c40a2ff2d81c169c9796a7"
+    sha256 "63b321b6ad3a7cbeaf127c32ef21da89fa7279192aa624692ab0068c63883a6a"
     url "https://github.com/sahithvibudhi/vibe-tree/releases/download/v#{version}/VibeTree-#{version}-arm64.dmg"
   end
   on_intel do
-    sha256 "fdb0784ee9e9e0e3e9be7e72ee6214f25ad5db306dd81569671dd8b213b55341"
+    sha256 "b5f21b2f2a1995354d42daa6605f7993315bf68c1e4d5508e9dc9094c69f0614"
     url "https://github.com/sahithvibudhi/vibe-tree/releases/download/v#{version}/VibeTree-#{version}-x64.dmg"
   end
 
