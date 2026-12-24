@@ -28,8 +28,7 @@ cask "vibetree" do
   ]
 
   caveats <<~EOS
-    VibeTree is not yet notarized by Apple. Install without the quarantine flag:
-      brew install --cask --no-quarantine sahithvibudhi/tap/vibetree
-    Or launch once and approve it under System Settings > Privacy & Security.
+    VibeTree is not yet notarized by Apple, so macOS blocks the first launch.
+    Open it once, then click Open Anyway under System Settings > Privacy & Security.
   EOS
 end
